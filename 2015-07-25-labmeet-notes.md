@@ -70,7 +70,7 @@ An uncompressed container is replaced by a compressed one that stores q prefixes
 -The q prefixes of suffix are stored in a bloom filter BF.
 q suffixes are stored in an array suf in lexicographic order of the prefixes of those suffixes.
 
--pref[𝛂] =1 if a prefix a exists with  alpha as its binary representation.
+-pref[𝛂] =1 if a prefix a exists with 𝛂 as its binary representation.
 
 -clust is an array of q bits one per suffix of array suf. A cluster is a list of consecutive suffixes in array suf that has the same prefix.
 
