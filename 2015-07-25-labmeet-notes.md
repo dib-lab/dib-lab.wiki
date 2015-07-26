@@ -49,7 +49,8 @@ Colors Representation After Compression
 
 If we can put each color set in a specific position in an array such that this position encodes into a number less than the color set size, then we can store the color set in the BFT using less space.
 Color set size is the number of kmers sharing a color multiplied by its size. So basically, they sort colors in a list based on the color set size in a decreasing order then they add each color set to an external array incrementally if :
-        integer encoding the position of the color in the array < size of the color
+        integer encoding the position of the color in the array < size of the color.
+
 Finally, each color is replaced in the BFT by its position in the external array
 
 
