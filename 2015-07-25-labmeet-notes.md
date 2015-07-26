@@ -82,6 +82,7 @@ if a exist, then its hamming weight is computed which is the index of the cluste
 To check of a kmer x exists in a BFT t, the look-up process traverses t and for each vertex v it checks its containers one after one. Remember that suffix and their colors are stored in uncompressed container during burst process, hence a vertex now either represent a suffix from an uncompressed container or a suffix rooted from its compressed container.
 
 -For the first case, and as the uncompressed container has no childs, a match indicates the presence of the kmer.
+
 -For the second case, the quer is checked for the x_suff[1..l]. If it is found, traverse is continued recursively to the corresponding childs.
 The absence of of x_suff[1..l] means the absence of the kmer as it can’t be located in another container of vertex v.  Remember that k is a multiple of l so kmer =k/l equal substrings.
 
