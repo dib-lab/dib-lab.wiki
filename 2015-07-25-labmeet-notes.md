@@ -99,7 +99,7 @@ Then the kmer is inserted. Insertion is simple if the container is uncompressed.
 If the container is compressed, the insertion of of s_pref =ab is pretty complicated:
 
 Remember in the look up process, the ‘a’ prefix existence is verified by checking pref array.
-If it does not exist: it is a FP, and we can insert now by setting pref[𝛂] to 1. So, in next look up, the verification will lead to a TP index and start position of cluster pos  are recomputed and updated. How? huh?
+If it does not exist: it is a FP, and we can insert now by setting pref[𝛂] to 1. So, in next look up, the verification will lead to a TP index and start position of cluster pos  are recomputed and updated.
 if it does exist: Then the suffix b is to be inserted into suf[pos]
 
 Evaluation
