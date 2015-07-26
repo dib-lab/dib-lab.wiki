@@ -25,10 +25,13 @@ Existing pan-genome Data structures
 -Burrows-Wheeler Transform (BWT) that rearranges the input data to enable better compression by aggregating characters with similar context.
 
 -FM-Index count and locate the occurrence of substring in BWT.
+
 -Bloom Filter BF   A bit array of n elements initialized with zeros, and it uses a set of hash functions for  look-up and insertion in a constant time.
+
 -Sequence Bloom Filter (SBT) is a binary tree with BFs as vertices.
    A query sequence is broken into a set of kmers then checked if they exist in the vertex  bloom filter. If yes, search is repeated on children if  not exist
 ing the proceeds on other vertices.
+
 Paper Scope: New pan-genome Data Structure
 ===========================================
 Proposes a new data structure for indexing and compressing  a pan-genome as a C-DBG, the Bloom Filter Trie (BFT). The trie stores kmers and  their colors. The new representation allows for compressing and indexing shared substrings.  It also allows quick checking for the existence of a given substring. It is incremental, alignemt and reference free, and allows for any format.
