@@ -18,4 +18,4 @@ Everyone should present once every ~6 weeks.
 
 * [2015-06-18](https://github.com/dib-lab/dib-lab/issues/48)
 * [2015-06-23](https://github.com/dib-lab/dib-lab/issues/49)
-* [7/25/15 lab meeting](https://github.com/dib-lab/dib-lab/issues/50)
+* [2015-07-25](https://github.com/dib-lab/dib-lab/issues/50)
