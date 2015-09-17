@@ -8,9 +8,15 @@
 
 ## Expectations
 
+### Presentations
+
 The presentation can be a formalized talk on research, practice for a seminar, or an update on things that were attempted and ways in which they succeeded or failed.
 
 Lightning talks can basically just be anything cool you're walking on!
+
+### Logistics
+
+The presenter should create a new github issue named "YYYY-MM-DD Lab Meeting" with the "lab-meeting" label, and link it on the bottom of this wiki page.
 
 Everyone should present once every ~6 weeks.
 
