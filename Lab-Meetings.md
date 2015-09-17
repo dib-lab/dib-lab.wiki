@@ -1,0 +1,15 @@
+## Format
+
+1) Lab Business
+2) Lightning talk
+    5 minute lightning talk.
+3) Presentation
+    45 minute presentation.
+
+## Expectations
+
+The presentation can be a formalized talk on research, practice for a seminar, or an update on things that were attempted and ways in which they succeeded or failed.
+
+Lightning talks can basically just be anything cool you're walking on!
+
+Everyone should present once every ~6 weeks.
