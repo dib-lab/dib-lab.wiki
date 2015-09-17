@@ -1,3 +1,4 @@
-Welcome to the dib-lab wiki!
+General DIB lab things! New members should start here for information on lab meetings and events. Some other links of interest are:
 
-[Lab Meetings](https://github.com/dib-lab/dib-lab/wiki/Lab-Meetings)
+* The [lab website](http://ivory.idyll.org/lab/)
+* Titus' [blog](http://ivory.idyll.org/blog/)
