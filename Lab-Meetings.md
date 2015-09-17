@@ -1,9 +1,9 @@
 ## Format
 
-1) Lab Business
-2) Lightning talk
+1. Lab Business
+2. Lightning talk
     5 minute lightning talk.
-3) Presentation
+3. Presentation
     45 minute presentation.
 
 ## Expectations
