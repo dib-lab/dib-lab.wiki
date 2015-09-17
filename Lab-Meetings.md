@@ -16,6 +16,6 @@ Everyone should present once every ~6 weeks.
 
 ## List of Meeting Notes
 
-* [[6/18/15 lab meeting notes|2015-06-18-labmeet-notes]] - first lab meeting at UC Davis!
+* 2015-06-18 https://github.com/dib-lab/dib-lab/issues/48
 * [[6/23/15 lab meeting|2015-06-23-labmeet-notes]] - Tamer on bcbio/diginorm benchmarking.
 * [[7/25/15 lab meeting|2015-07-25-labmeet-notes]] - Sherine on mining assembler behavior.
