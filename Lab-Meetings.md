@@ -5,6 +5,8 @@
     5 minute lightning talk.
 3. Presentation
     45 minute presentation.
+4. Group Lab Cleanup
+    5 minutes cleaning up the lab space.
 
 ## Expectations
 
